@@ -1,7 +1,7 @@
 ```zsh
 >Ilyass Bouiddou
 ```
-<img align="left" alt="oui" src="https://media.licdn.com/dms/image/v2/D4E03AQFmEM0dp6Dxzg/profile-displayphoto-crop_800_800/B4EaFQ3.bvKoAI-/0/1792358214230?e=1799280000&v=beta&t=_TqJTXRYyiqF8Y432-K-ZXptkBvt5cBKRps_zwkIbrA" width="300" height="300" />
+<img align="left" alt="oui" src="https://media.licdn.com/dms/image/v2/D4E03AQFmEM0dp6Dxzg/profile-displayphoto-crop_800_800/B4EaFQ3.bvKoAI-/0/1792358214230?e=1799280000&v=beta&t=_TqJTXRYyiqF8Y432-K-ZXptkBvt5cBKRps_zwkIbrA" width="350" height="350" />
 
 ```zig
 ilbouidd@student.42.fr
